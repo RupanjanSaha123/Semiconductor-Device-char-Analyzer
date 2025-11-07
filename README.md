@@ -95,6 +95,8 @@ It was created to provide an **interactive and visual way** to study semiconduct
 ## 📸 Screenshots 
 
 * Diode I–V curve
+ <img width="1919" height="1022" alt="Screenshot 2025-11-02 064759" src="https://github.com/user-attachments/assets/dbe6f1ae-b053-47b0-a7a7-dab9fb5ce899" />
+
 * BJT output characteristics
 * MOSFET transfer curve
 * LED behavior visualization
